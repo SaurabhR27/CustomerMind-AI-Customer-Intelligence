@@ -1,5 +1,7 @@
 # CustomerMind AI — Customer Intelligence & Churn Analytics
 
+![Project banner](assets/banner.svg)
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![ML](https://img.shields.io/badge/ML-scikit--learn-orange) ![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B) ![Portfolio](https://img.shields.io/badge/Project-Portfolio-success)
 
 An end-to-end customer analytics portfolio project combining churn prediction, customer segmentation by risk, feedback sentiment analysis, and a retention action queue. Built by **Saurabh Rastogi**.
