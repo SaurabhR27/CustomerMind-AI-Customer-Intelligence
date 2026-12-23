@@ -7,7 +7,12 @@
 An end-to-end customer analytics portfolio project combining churn prediction, customer segmentation by risk, feedback sentiment analysis, and a retention action queue. Built by **Saurabh Rastogi**.
 
 ## Live dashboard
-Deploy on [Streamlit Community Cloud](https://share.streamlit.io/) with app.py as the entry point. Add the public URL here after deployment and verification.
+
+<https://customermind-ai-customer-intelligence-nbsfmmvd3snwbkw9nkfmok.streamlit.app/>
+
+[![Open live app](https://img.shields.io/badge/🚀_Open-Live_Dashboard-FF4B4B?style=for-the-badge)](https://customermind-ai-customer-intelligence-nbsfmmvd3snwbkw9nkfmok.streamlit.app/) · [View source code](https://github.com/SaurabhR27/CustomerMind-AI-Customer-Intelligence)
+
+The app is deployed on Streamlit Community Cloud.
 
 ## Dashboard features
 - Customer, observed churn, high-risk customer, and holdout ROC-AUC KPIs.
